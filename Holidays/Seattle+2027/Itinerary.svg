@@ -201,10 +201,13 @@
        fill-rule="evenodd"
        id="path19" />
     <a
-       xlink:href="https://www.google.com/url?q=https://www.frs-clipper.com/seattle-victoria-ferry&amp;sa=D&amp;source=editors&amp;ust=1798200305026510&amp;usg=AOvVaw3xkPexjo7K6X8h4SKB2ZHW"
+       xlink:href="https://www.frs-clipper.com/seattle-victoria-ferry"
        target="_blank"
        rel="noreferrer"
-       id="a20">
+       id="Ferry1"
+       inkscape:label="Ferry to Victoria">
+      <title
+         id="title2">FRS Clipper</title>
       <path
          fill="transparent"
          fill-opacity="0"
@@ -212,12 +215,6 @@
          fill-rule="evenodd"
          id="path20" />
     </a>
-    <path
-       fill="#000000"
-       fill-opacity="0.0"
-       d="m717.0 398.0l82.99213 0l0 20.094482l-82.99213 0z"
-       fill-rule="evenodd"
-       id="path21" />
     <a
        xlink:href="https://vancouverislandbucketlist.com/vancouver-island/bc-ferries/"
        target="_blank"
