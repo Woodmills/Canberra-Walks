@@ -219,10 +219,13 @@
        fill-rule="evenodd"
        id="path21" />
     <a
-       xlink:href="https://www.google.com/url?q=https://vancouverislandbucketlist.com/vancouver-island/bc-ferries/&amp;sa=D&amp;source=editors&amp;ust=1798200305026719&amp;usg=AOvVaw21VnYF4QMBveOMYj4tobuP"
+       xlink:href="https://vancouverislandbucketlist.com/vancouver-island/bc-ferries/"
        target="_blank"
        rel="noreferrer"
-       id="a22">
+       id="a22"
+       inkscape:label="Ferry 2">
+      <title
+         id="title1">BC Ferries</title>
       <path
          fill="transparent"
          fill-opacity="0"
