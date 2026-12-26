@@ -34,7 +34,7 @@
      inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="1"
-     inkscape:current-layer="g22" />
+     inkscape:current-layer="g3" />
   <clipPath
      id="p.0">
     <path
@@ -44,7 +44,8 @@
   </clipPath>
   <g
      clip-path="url(#p.0)"
-     id="g22">
+     id="g22"
+     inkscape:label="Travel links">
     <g
        transform="matrix(0.61536089,0,0,0.61536168,0,-5.3044619)"
        id="g4"
@@ -140,66 +141,52 @@
          fill-rule="evenodd"
          id="path12" />
     </a>
-    <path
-       fill="#000000"
-       fill-opacity="0.0"
-       d="m415.67453 299.22156l132.44095 0l0 30.803131l-132.44095 0z"
-       fill-rule="evenodd"
-       id="path13" />
+    <g
+       id="g3"
+       inkscape:highlight-color="#1c76ae"
+       inkscape:label="Convention">
+      <a
+         xlink:href="https://www.brindabellachorus.org.au/"
+         target="_blank"
+         rel="noreferrer"
+         id="a14"
+         inkscape:label="Brindabella Chorus web site">
+        <path
+           fill="transparent"
+           fill-opacity="0"
+           d="m415.67453 299.22156l132.44095 0l0 30.803131l-132.44095 0z"
+           fill-rule="evenodd"
+           id="path14" />
+      </a>
+      <a
+         xlink:href="https://singunited.org/sites/default/files/Events/2027-Seattle/2027-Seattle_ChorusSemifinals_OAP_REV__Nov_4_2026.pdf"
+         target="_blank"
+         rel="noreferrer"
+         id="a16"
+         inkscape:label="Chorus schedule (pdf)">
+        <path
+           fill="transparent"
+           fill-opacity="0"
+           d="m 416.75592,337.83728 h 132.44092 v 11.90549 H 416.75592 Z"
+           fill-rule="evenodd"
+           id="path16" />
+      </a>
+    </g>
     <a
-       xlink:href="https://www.google.com/url?q=https://www.brindabellachorus.org.au/&amp;sa=D&amp;source=editors&amp;ust=1798200305025857&amp;usg=AOvVaw001hUqshLYKiBp1HSD_rfI"
+       xlink:href="https://vancouverislandbucketlist.com/vancouver-island/bc-ferries/"
        target="_blank"
        rel="noreferrer"
-       id="a14">
+       id="a22"
+       inkscape:label="Ferry 2">
+      <title
+         id="title1">BC Ferries</title>
       <path
          fill="transparent"
          fill-opacity="0"
-         d="m415.67453 299.22156l132.44095 0l0 30.803131l-132.44095 0z"
+         d="m717.0 398.0l82.99213 0l0 20.094482l-82.99213 0z"
          fill-rule="evenodd"
-         id="path14" />
+         id="path22" />
     </a>
-    <path
-       fill="#000000"
-       fill-opacity="0.0"
-       d="m416.75592 337.83728l132.44092 0l0 11.905487l-132.44092 0z"
-       fill-rule="evenodd"
-       id="path15" />
-    <a
-       xlink:href="https://www.google.com/url?q=https://singunited.org/sites/default/files/Events/2027-Seattle/2027-Seattle_ChorusSemifinals_OAP_REV__Nov_4_2026.pdf&amp;sa=D&amp;source=editors&amp;ust=1798200305026099&amp;usg=AOvVaw3mld8hMhs7m5vxDjHD7M-v"
-       target="_blank"
-       rel="noreferrer"
-       id="a16">
-      <path
-         fill="transparent"
-         fill-opacity="0"
-         d="m416.75592 337.83728l132.44092 0l0 11.905487l-132.44092 0z"
-         fill-rule="evenodd"
-         id="path16" />
-    </a>
-    <path
-       fill="#000000"
-       fill-opacity="0.0"
-       d="m376.0 246.0l123.77954 0l0 11.905518l-123.77954 0z"
-       fill-rule="evenodd"
-       id="path17" />
-    <a
-       xlink:href="https://www.google.com/url?q=https://www.amtrak.com/onboard/onboard-accommodations-for-all-your-needs/sleeper-car-accommodations/bedrooms&amp;sa=D&amp;source=editors&amp;ust=1798200305026332&amp;usg=AOvVaw38BPPD2bjREMDafSTdmVQ0"
-       target="_blank"
-       rel="noreferrer"
-       id="a18">
-      <path
-         fill="transparent"
-         fill-opacity="0"
-         d="m376.0 246.0l123.77954 0l0 11.905518l-123.77954 0z"
-         fill-rule="evenodd"
-         id="path18" />
-    </a>
-    <path
-       fill="#000000"
-       fill-opacity="0.0"
-       d="m808.50134 284.5013l65.00787 0l0 11.905518l-65.00787 0z"
-       fill-rule="evenodd"
-       id="path19" />
     <a
        xlink:href="https://www.frs-clipper.com/seattle-victoria-ferry"
        target="_blank"
@@ -216,19 +203,19 @@
          id="path20" />
     </a>
     <a
-       xlink:href="https://vancouverislandbucketlist.com/vancouver-island/bc-ferries/"
+       xlink:href="https://www.amtrak.com/onboard/onboard-accommodations-for-all-your-needs/sleeper-car-accommodations/bedrooms"
        target="_blank"
        rel="noreferrer"
-       id="a22"
-       inkscape:label="Ferry 2">
+       id="a18"
+       inkscape:label="Sleeper cabin">
       <title
-         id="title1">BC Ferries</title>
+         id="title3">Bedroom cabin</title>
       <path
          fill="transparent"
          fill-opacity="0"
-         d="m717.0 398.0l82.99213 0l0 20.094482l-82.99213 0z"
+         d="m376.0 246.0l123.77954 0l0 11.905518l-123.77954 0z"
          fill-rule="evenodd"
-         id="path22" />
+         id="path18" />
     </a>
   </g>
 </svg>
