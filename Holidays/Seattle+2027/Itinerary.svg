@@ -26,7 +26,7 @@
      inkscape:deskcolor="#d1d1d1"
      showgrid="false"
      inkscape:zoom="2.6304372"
-     inkscape:cx="180.76843"
+     inkscape:cx="180.57834"
      inkscape:cy="417.04094"
      inkscape:window-width="1920"
      inkscape:window-height="1008"
@@ -57,11 +57,10 @@
      id="g9"
      inkscape:highlight-color="#38761d"
      inkscape:label="Sightseeing"><a
-       id="a3"
+       id="a9"
        xlink:href="https://bcaletrail.ca/region/vancouver-island/"
-       inkscape:label="Ale Trail"
-       target="_blank"><title
-         id="title9">BC Ale Trail</title><path
+       target="_blank"
+       xlink:title="BC Ale Trail"><path
          id="path2"
          style="stroke-width:1.1538"
          d="m 151.69062,381.87845 c 0,12.30283 -4.21496,23.44095 -11.02962,31.50336 -6.81466,8.06241 -16.22902,13.04912 -26.62784,13.04912 -10.39882,0 -19.813185,-4.98671 -26.627845,-13.04912 -6.81466,-8.06241 -11.029616,-19.20053 -11.029617,-31.50336 -10e-7,-12.30283 4.214953,-23.44095 11.029614,-31.50337 6.81466,-8.06241 16.229028,-13.04912 26.627848,-13.04912 10.39882,0 19.81319,4.98671 26.62785,13.04912 6.81466,8.06242 11.02961,19.20054 11.02961,31.50337 z"
