@@ -34,7 +34,7 @@
      inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="1"
-     inkscape:current-layer="g22" />
+     inkscape:current-layer="a6" />
   <clipPath
      id="p.0">
     <path
@@ -132,29 +132,27 @@
          fill-rule="evenodd"
          id="path16" />
     </a>
+    <a
+       xlink:href="https://singunited.org/seattle2027"
+       target="_blank"
+       rel="noreferrer"
+       id="a6"
+       style="display:none"
+       inkscape:label="SUI">
+      <title
+         id="title8">Convention web site</title>
+      <path
+         fill="transparent"
+         fill-opacity="0"
+         d="m 153.7874,266.66666 h 250.01576 v 71.18112 H 153.7874 Z"
+         fill-rule="evenodd"
+         id="path6" />
+    </a>
   </g>
   <g
      clip-path="url(#p.0)"
      id="g22"
      inkscape:label="Travel links">
-    <path
-       fill="#000000"
-       fill-opacity="0.0"
-       d="m153.7874 266.66666l250.01576 0l0 71.18112l-250.01576 0z"
-       fill-rule="evenodd"
-       id="path5" />
-    <a
-       xlink:href="https://www.google.com/url?q=https://singunited.org/seattle2027&amp;sa=D&amp;source=editors&amp;ust=1798200305025114&amp;usg=AOvVaw2WkaoG1DEKoyf4FHSCjXXO"
-       target="_blank"
-       rel="noreferrer"
-       id="a6">
-      <path
-         fill="transparent"
-         fill-opacity="0"
-         d="m153.7874 266.66666l250.01576 0l0 71.18112l-250.01576 0z"
-         fill-rule="evenodd"
-         id="path6" />
-    </a>
     <a
        xlink:href="https://vancouverislandbucketlist.com/vancouver-island/bc-ferries/"
        target="_blank"
